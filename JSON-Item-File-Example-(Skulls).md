@@ -4,3 +4,5 @@ NOTE: The order of the sections was not intentional
 
 In this example this is showing all the possible sections for a Custom Player skull
 ![Skull Item Example](https://i.imgur.com/JbeSqvO.png)
+
+[See the Picture in a bigger size](https://imgur.com/a/7FEth)
